@@ -1,0 +1,237 @@
+.app {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Mobile Tab Bar - hidden on desktop */
+.mobile-tab-bar {
+  display: none;
+}
+
+
+/* Editor Panel */
+.editor-panel {
+  width: 420px;
+  flex-shrink: 0;
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--border-color);
+  height: 100vh;
+}
+
+.editor-header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-primary);
+  flex-shrink: 0;
+}
+
+.editor-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.editor-logo svg {
+  color: var(--accent-primary);
+}
+
+.editor-logo h1 {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.02em;
+}
+
+.new-invoice-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: var(--font-size-xs);
+}
+
+.editor-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+/* Preview Panel */
+.preview-panel {
+  flex: 1;
+  display: flex;
+  background: var(--preview-bg);
+  overflow: hidden;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  padding: 12px 24px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  border: 1px solid var(--border-color);
+  z-index: 1000;
+  animation: toastIn 0.3s ease;
+}
+
+.toast svg {
+  color: var(--success);
+  flex-shrink: 0;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+/* ===========================
+   MOBILE RESPONSIVE (< 768px)
+   =========================== */
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  /* Show mobile tab bar */
+  .mobile-tab-bar {
+    display: block;
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    padding: 8px 12px;
+    flex-shrink: 0;
+    z-index: 10;
+  }
+
+  .mobile-tab-bar-inner {
+    display: flex;
+    gap: 4px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-md);
+    padding: 3px;
+  }
+
+  .mobile-tab {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: transparent;
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .mobile-tab.active {
+    background: var(--accent-primary);
+    color: white;
+    box-shadow: 0 2px 8px rgba(108, 92, 231, 0.3);
+  }
+
+  .mobile-tab svg {
+    flex-shrink: 0;
+  }
+
+  /* Show/hide panels based on tab */
+  .editor-panel {
+    width: 100%;
+    height: 100%;
+    border-right: none;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .editor-panel.mobile-hidden {
+    display: none;
+  }
+
+  .preview-panel {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+  }
+
+  .preview-panel.mobile-hidden {
+    display: none;
+  }
+
+  /* Editor layout adjustments */
+  .editor-header {
+    padding: 10px 14px;
+  }
+
+  .editor-logo h1 {
+    font-size: 15px;
+  }
+
+  .editor-scroll {
+    padding: 14px;
+  }
+
+  /* Toast position for mobile */
+  .toast {
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    transform: none;
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  @keyframes toastIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 400px) {
+  .editor-scroll {
+    padding: 10px;
+  }
+
+  .editor-header {
+    padding: 8px 10px;
+  }
+}

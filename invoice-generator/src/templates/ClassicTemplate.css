@@ -1,0 +1,233 @@
+.template-classic {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    padding: 40px;
+    color: #333;
+    background: white;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.template-page-number {
+    text-align: center;
+    font-size: 10px;
+    color: #999;
+    padding: 12px 0 4px;
+    letter-spacing: 0.5px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Universal table text wrapping for all templates */
+.template-classic table,
+.template-modern table,
+.template-minimal table,
+.template-bold table,
+.template-professional table,
+.template-creative table {
+    table-layout: fixed;
+}
+
+.template-classic td:first-child,
+.template-modern td:first-child,
+.template-minimal td:first-child,
+.template-bold td:first-child,
+.template-professional td:first-child,
+.template-creative td:first-child {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+}
+
+.classic-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.classic-brand {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.classic-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+.classic-company-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+
+.classic-company-detail {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.classic-invoice-label h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+    letter-spacing: 3px;
+    text-align: right;
+}
+
+.classic-invoice-number {
+    font-size: 14px;
+    color: #7f8c8d;
+    text-align: right;
+    margin-top: 4px;
+}
+
+.classic-divider {
+    height: 2px;
+    background: linear-gradient(to right, #2c3e50, #bdc3c7);
+    margin: 20px 0;
+}
+
+.classic-info-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.classic-bill-to h3 {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #7f8c8d;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.classic-client-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+
+.classic-bill-to p {
+    font-size: 11px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.classic-dates {
+    text-align: right;
+}
+
+.classic-date-row {
+    display: flex;
+    gap: 16px;
+    justify-content: flex-end;
+    font-size: 11px;
+    margin-bottom: 6px;
+}
+
+.classic-date-row span:first-child {
+    color: #7f8c8d;
+    font-weight: 600;
+}
+
+.classic-date-row span:last-child {
+    color: #333;
+    min-width: 100px;
+    text-align: right;
+}
+
+.classic-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+}
+
+.classic-table thead tr {
+    border-top: 2px solid #2c3e50;
+    border-bottom: 2px solid #2c3e50;
+}
+
+.classic-table th {
+    padding: 10px 12px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #2c3e50;
+    text-align: left;
+    font-weight: 700;
+}
+
+.classic-table th:last-child,
+.classic-table th:nth-child(2),
+.classic-table th:nth-child(3),
+.classic-table th:nth-child(4) {
+    text-align: right;
+}
+
+.classic-table td {
+    padding: 10px 12px;
+    font-size: 11px;
+    color: #444;
+    border-bottom: 1px solid #eee;
+}
+
+.classic-table td:last-child,
+.classic-table td:nth-child(2),
+.classic-table td:nth-child(3),
+.classic-table td:nth-child(4) {
+    text-align: right;
+}
+
+.classic-totals {
+    margin-left: auto;
+    width: 250px;
+    margin-bottom: 30px;
+}
+
+.classic-total-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 12px;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.classic-grand-total {
+    border-bottom: 2px solid #2c3e50;
+    border-top: 2px solid #2c3e50;
+    font-weight: 700;
+    font-size: 16px;
+    color: #1a1a2e;
+    padding: 12px 0;
+    margin-top: 4px;
+}
+
+.classic-notes {
+    margin-top: 30px;
+    padding-top: 16px;
+    border-top: 1px solid #eee;
+}
+
+.classic-notes h3 {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #7f8c8d;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.classic-notes p {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}

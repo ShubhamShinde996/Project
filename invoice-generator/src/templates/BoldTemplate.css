@@ -1,0 +1,186 @@
+.template-bold {
+    font-family: 'Inter', sans-serif;
+    color: #2d2d2d;
+    background: white;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.bold-header {
+    background: linear-gradient(135deg, #0c0c1d 0%, #1a1a3e 50%, #2d1f5e 100%);
+    padding: 36px 40px;
+}
+
+.bold-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bold-brand {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.bold-logo {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.bold-company-name {
+    font-size: 22px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.bold-company-sub {
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 4px;
+}
+
+.bold-invoice-info {
+    text-align: right;
+}
+
+.bold-invoice-title {
+    font-size: 28px;
+    font-weight: 800;
+    color: #a29bfe;
+    letter-spacing: 4px;
+}
+
+.bold-invoice-number {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 4px;
+}
+
+.bold-body {
+    padding: 30px 40px 40px;
+}
+
+.bold-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.bold-detail-heading {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #6c5ce7;
+    margin-bottom: 6px;
+}
+
+.bold-detail-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+.bold-detail-text {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.bold-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+}
+
+.bold-table thead tr {
+    background: #f8f7ff;
+}
+
+.bold-table th {
+    padding: 12px 14px;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #6c5ce7;
+    text-align: left;
+    font-weight: 700;
+    border-bottom: 2px solid #6c5ce7;
+}
+
+.bold-table th:last-child,
+.bold-table th:nth-child(2),
+.bold-table th:nth-child(3),
+.bold-table th:nth-child(4) {
+    text-align: right;
+}
+
+.bold-table td {
+    padding: 12px 14px;
+    font-size: 11px;
+    color: #333;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.bold-table td:last-child,
+.bold-table td:nth-child(2),
+.bold-table td:nth-child(3),
+.bold-table td:nth-child(4) {
+    text-align: right;
+}
+
+.bold-totals {
+    margin-left: auto;
+    width: 250px;
+    margin-bottom: 30px;
+}
+
+.bold-total-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 12px;
+    color: #666;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.bold-grand-total {
+    background: linear-gradient(135deg, #0c0c1d, #2d1f5e);
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-top: 8px;
+    border: none;
+    letter-spacing: 1px;
+}
+
+.bold-notes {
+    margin-top: 30px;
+    padding: 16px;
+    background: #f8f7ff;
+    border-radius: 8px;
+}
+
+.bold-notes-heading {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #6c5ce7;
+    margin-bottom: 6px;
+}
+
+.bold-notes p {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}

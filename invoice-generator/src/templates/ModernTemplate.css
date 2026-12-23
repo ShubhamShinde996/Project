@@ -1,0 +1,223 @@
+.template-modern {
+    font-family: 'Inter', sans-serif;
+    padding: 0;
+    color: #2d3436;
+    background: white;
+    min-height: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.modern-accent-bar {
+    height: 6px;
+    background: linear-gradient(90deg, #6c5ce7, #a29bfe, #74b9ff);
+}
+
+.modern-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px 20px;
+}
+
+.modern-brand {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.modern-logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.modern-company-name {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2d3436;
+    letter-spacing: -0.5px;
+}
+
+.modern-tagline {
+    font-size: 11px;
+    color: #636e72;
+    margin-top: 2px;
+}
+
+.modern-invoice-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.modern-badge-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #6c5ce7;
+    background: rgba(108, 92, 231, 0.08);
+    padding: 4px 14px;
+    border-radius: 20px;
+}
+
+.modern-badge-number {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2d3436;
+}
+
+.modern-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    padding: 0 40px;
+    margin-bottom: 28px;
+}
+
+.modern-info-card {
+    background: #f8f9ff;
+    border-radius: 10px;
+    padding: 16px;
+    border: 1px solid #eef0ff;
+}
+
+.modern-info-label {
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #6c5ce7;
+    margin-bottom: 8px;
+}
+
+.modern-info-name {
+    font-size: 14px;
+    font-weight: 700;
+    color: #2d3436;
+    margin-bottom: 4px;
+}
+
+.modern-info-detail {
+    font-size: 10px;
+    color: #636e72;
+    line-height: 1.6;
+}
+
+.modern-info-detail strong {
+    color: #2d3436;
+}
+
+.modern-table-wrap {
+    padding: 0 40px;
+    margin-bottom: 24px;
+}
+
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.modern-table thead tr {
+    background: #6c5ce7;
+}
+
+.modern-table th {
+    padding: 12px 14px;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+    text-align: left;
+    font-weight: 600;
+}
+
+.modern-table th:last-child,
+.modern-table th:nth-child(2),
+.modern-table th:nth-child(3),
+.modern-table th:nth-child(4) {
+    text-align: right;
+}
+
+.modern-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.modern-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.modern-table td {
+    padding: 12px 14px;
+    font-size: 11px;
+    color: #2d3436;
+    border-bottom: 1px solid #f0f0f5;
+}
+
+.modern-table td:last-child,
+.modern-table td:nth-child(2),
+.modern-table td:nth-child(3),
+.modern-table td:nth-child(4) {
+    text-align: right;
+}
+
+.modern-amount {
+    font-weight: 600;
+}
+
+.modern-totals-section {
+    padding: 0 40px;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 30px;
+}
+
+.modern-totals {
+    width: 240px;
+}
+
+.modern-total-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 12px;
+    color: #636e72;
+}
+
+.modern-grand-total {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
+.modern-notes {
+    margin: 0 40px 40px;
+    padding: 16px;
+    background: #f8f9ff;
+    border-radius: 10px;
+    border-left: 3px solid #6c5ce7;
+}
+
+.modern-notes-label {
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #6c5ce7;
+    margin-bottom: 6px;
+}
+
+.modern-notes p {
+    font-size: 10px;
+    color: #636e72;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}

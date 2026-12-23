@@ -1,0 +1,57 @@
+.export-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 24px;
+    background: var(--accent-gradient);
+    color: white;
+    font-weight: 700;
+    font-size: var(--font-size-md);
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    box-shadow: var(--shadow-glow);
+    letter-spacing: 0.02em;
+}
+
+.export-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px var(--accent-glow);
+}
+
+.export-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.export-btn:disabled {
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+.export-btn-loading {
+    background: var(--bg-tertiary);
+    box-shadow: none;
+}
+
+.export-btn-success {
+    background: linear-gradient(135deg, #00b894, #00cec9);
+    box-shadow: 0 0 20px rgba(0, 206, 201, 0.3);
+}
+
+.export-spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

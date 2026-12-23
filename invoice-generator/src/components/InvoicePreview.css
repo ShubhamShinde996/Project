@@ -1,0 +1,145 @@
+.invoice-preview-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    overflow-y: auto;
+    background: var(--preview-bg);
+    background-image:
+        radial-gradient(circle at 20% 50%, rgba(108, 92, 231, 0.03) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(162, 155, 254, 0.03) 0%, transparent 50%);
+}
+
+/* Floating export button — always visible at bottom center of preview */
+.preview-export-footer {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+
+/* On desktop, offset for the 420px editor sidebar */
+@media (min-width: 769px) {
+    .preview-export-footer {
+        left: calc(420px + (100% - 420px) / 2);
+    }
+}
+
+.preview-export-footer .export-btn {
+    box-shadow: 0 4px 20px rgba(108, 92, 231, 0.4);
+}
+
+/* Hidden container for PDF export */
+.invoice-export-container {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 210mm;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Each export page is exactly A4 */
+.invoice-export-page {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background: white;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.invoice-export-page>div:not(.template-creative) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Creative template needs row layout for sidebar, not column */
+.invoice-export-page>.template-creative {
+    flex: 1;
+}
+
+/* Stack of page cards */
+.invoice-pages-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    transform-origin: top center;
+}
+
+/* Each page card */
+.invoice-page-card {
+    position: relative;
+}
+
+/* Each page is exactly A4 size */
+.invoice-page-clip {
+    width: 210mm;
+    height: 297mm;
+    overflow: hidden;
+    background: white;
+    box-shadow:
+        0 1px 3px rgba(0, 0, 0, 0.08),
+        0 8px 30px rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Scale down for various screen sizes */
+@media (max-width: 1600px) {
+    .invoice-pages-stack {
+        transform: scale(0.65);
+        gap: 16px;
+    }
+
+    .invoice-preview-wrapper {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .invoice-pages-stack {
+        transform: scale(0.50);
+        gap: 12px;
+    }
+}
+
+@media (max-width: 900px) {
+    .invoice-pages-stack {
+        transform: scale(0.42);
+        gap: 10px;
+    }
+
+    .invoice-preview-wrapper {
+        padding: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .invoice-preview-wrapper {
+        padding: 10px;
+        align-items: center;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .invoice-pages-stack {
+        /* Scale to fill mobile screen width: (viewport - padding) / A4 width */
+        transform: scale(calc((100vw - 20px) / 793.7px));
+        transform-origin: top center;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 400px) {
+    .invoice-pages-stack {
+        transform: scale(calc((100vw - 20px) / 793.7px));
+        gap: 8px;
+    }
+}

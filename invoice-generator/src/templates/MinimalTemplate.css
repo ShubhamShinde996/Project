@@ -1,0 +1,178 @@
+.template-minimal {
+    font-family: 'Inter', sans-serif;
+    padding: 50px;
+    color: #3d3d3d;
+    background: white;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.minimal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.minimal-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.minimal-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.minimal-company-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.minimal-invoice-title {
+    font-size: 28px;
+    font-weight: 300;
+    color: #999;
+    letter-spacing: 4px;
+    text-transform: lowercase;
+}
+
+.minimal-meta {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.minimal-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    color: #3d3d3d;
+}
+
+.minimal-meta-label {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #aaa;
+    font-weight: 500;
+}
+
+.minimal-parties {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.minimal-party-label {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #aaa;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.minimal-party-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+}
+
+.minimal-party-detail {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.7;
+}
+
+.minimal-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+.minimal-table th {
+    padding: 12px 0;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #aaa;
+    text-align: left;
+    font-weight: 500;
+    border-bottom: 1px solid #eee;
+}
+
+.minimal-table th:last-child,
+.minimal-table th:nth-child(2),
+.minimal-table th:nth-child(3),
+.minimal-table th:nth-child(4) {
+    text-align: right;
+}
+
+.minimal-table td {
+    padding: 14px 0;
+    font-size: 12px;
+    color: #3d3d3d;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.minimal-table td:last-child,
+.minimal-table td:nth-child(2),
+.minimal-table td:nth-child(3),
+.minimal-table td:nth-child(4) {
+    text-align: right;
+}
+
+.minimal-totals {
+    margin-left: auto;
+    width: 220px;
+    margin-bottom: 40px;
+}
+
+.minimal-total-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    font-size: 12px;
+    color: #777;
+}
+
+.minimal-total-final {
+    border-top: 1px solid #eee;
+    margin-top: 8px;
+    padding-top: 12px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #1a1a1a;
+}
+
+.minimal-notes {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.minimal-notes-label {
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #aaa;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.minimal-notes p {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.7;
+    white-space: pre-wrap;
+}

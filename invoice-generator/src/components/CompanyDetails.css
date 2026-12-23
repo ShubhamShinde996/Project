@@ -1,0 +1,77 @@
+.logo-upload-area {
+    border: 2px dashed var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    background: var(--bg-input);
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-upload-area:hover {
+    border-color: var(--accent-primary);
+    background: rgba(108, 92, 231, 0.05);
+}
+
+.logo-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-muted);
+}
+
+.logo-placeholder span {
+    font-size: var(--font-size-xs);
+}
+
+.logo-placeholder svg {
+    opacity: 0.5;
+}
+
+.logo-preview-container {
+    position: relative;
+    display: inline-block;
+}
+
+.logo-preview {
+    max-width: 100px;
+    max-height: 60px;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
+}
+
+.logo-remove-btn {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--danger);
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--bg-card);
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+}
+
+.logo-remove-btn:hover {
+    transform: scale(1.15);
+}
+
+.save-profile-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 4px;
+}
